@@ -1,0 +1,129 @@
+/* Global styles matching ezbookkeeping design */
+* { box-sizing: border-box; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+
+.v-application {
+    font-family: 'Roboto', sans-serif !important;
+}
+
+/* Sidebar navigation */
+.app-sidebar {
+    background: #009688 !important;
+    min-height: 100vh;
+}
+
+.app-sidebar .v-list-item {
+    color: rgba(255,255,255,0.85) !important;
+    border-radius: 8px;
+    margin: 2px 8px;
+}
+
+.app-sidebar .v-list-item--active,
+.app-sidebar .v-list-item:hover {
+    background: rgba(255,255,255,0.15) !important;
+    color: #fff !important;
+}
+
+.app-sidebar .v-list-item__prepend .v-icon {
+    color: rgba(255,255,255,0.85) !important;
+}
+
+/* Top bar */
+.app-topbar {
+    background: #009688 !important;
+    color: #fff !important;
+}
+
+/* Dashboard cards */
+.stat-card {
+    border-radius: 12px !important;
+    overflow: hidden;
+}
+
+.stat-card .stat-label {
+    font-size: 0.8rem;
+    color: rgba(0,0,0,0.54);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.stat-card .stat-value {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #212121;
+}
+
+.stat-card.income .stat-value { color: #4caf50; }
+.stat-card.expense .stat-value { color: #f44336; }
+.stat-card.transfer .stat-value { color: #2196f3; }
+
+/* Transaction list */
+.transaction-item {
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+.transaction-item:last-child {
+    border-bottom: none;
+}
+
+.amount-expense { color: #f44336 !important; }
+.amount-income { color: #4caf50 !important; }
+.amount-transfer { color: #2196f3 !important; }
+
+/* Account chips */
+.account-chip {
+    border-radius: 6px !important;
+}
+
+/* Category icon circles */
+.category-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+/* Page header */
+.page-header {
+    padding: 16px 24px;
+    background: #fff;
+    border-bottom: 1px solid rgba(0,0,0,0.08);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Fab button */
+.fab-add {
+    position: fixed !important;
+    bottom: 24px;
+    right: 24px;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: rgba(0,0,0,0.2); border-radius: 3px; }
+::-webkit-scrollbar-track { background: transparent; }
+
+/* Auth pages */
+.auth-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #00897b 0%, #009688 50%, #26a69a 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.auth-card {
+    border-radius: 16px !important;
+    box-shadow: 0 8px 40px rgba(0,0,0,0.12) !important;
+}
